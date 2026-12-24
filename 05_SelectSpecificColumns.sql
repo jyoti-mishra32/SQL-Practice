@@ -1,0 +1,1 @@
+SELECT StudentName, Age, City FROM Students;

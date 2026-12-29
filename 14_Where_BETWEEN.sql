@@ -1,0 +1,2 @@
+SELECT * FROM Students
+Where Age BETWEEN 22 AND 24;
